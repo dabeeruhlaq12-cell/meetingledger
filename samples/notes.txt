@@ -1,0 +1,14 @@
+Weekly ops sync
+Attendees: Priya, Arjun, Meera, Sam
+
+Priya: Good morning everyone. Arjun, where are we on the vendor contract?
+Arjun: Legal still has it. I'll chase them and send the signed copy by Friday.
+Meera: The client wants the revised floor plan. I will share the updated layout tomorrow.
+Sam: I can set up the staging server, but I need access first.
+Priya: Okay. Meera to get Sam the server credentials by EOD.
+Priya: We need to finalise the budget by end of month.
+Arjun: I think the logistics cost will go up.
+Action items:
+- [ ] Priya: book the venue walkthrough next Tuesday
+- Sam will draft the incident runbook in 2 weeks
+- AI: Arjun - update the risk register
